@@ -1,0 +1,7 @@
+experiment,parameters,hypothesis,fit_through,selection_period,fit_predict_seconds,log_loss,pr_auc_ap,roc_auc,brier,value_at_0_50
+Histogram boosting / more leaves,iterations=150; rate=.08; leaves=31; min_leaf=35,Increase only the leaf limit,2017-02,2017-03 to 2017-04,7.157,0.4538790661090052,0.8044279542006805,0.8499241464191898,0.1511838093385711,232802.41095
+Histogram boosting,iterations=150; rate=.08; leaves=15; min_leaf=35,Sequential trees improve probability scoring,2017-02,2017-03 to 2017-04,7.653,0.4621583582703845,0.7975950755975865,0.8432182989736777,0.1546715815267645,211625.70525
+Random Forest / smaller leaf,trees=100; max_depth=16; min_leaf=10; max_features=sqrt,Lower only the minimum leaf size,2017-02,2017-03 to 2017-04,26.123,0.4747194428576228,0.7973413416736835,0.8436254698268416,0.15724474074575928,207262.96829999998
+Random Forest,trees=100; max_depth=16; min_leaf=24; max_features=sqrt,Bagging captures nonlinear effects,2017-02,2017-03 to 2017-04,27.127,0.480287130552023,0.7950872174164445,0.8409181764166285,0.15871035901382197,208469.73015
+Logistic baseline,C=1.0; scaled numeric inputs,Linear probability benchmark,2017-02,2017-03 to 2017-04,1.745,0.500774803902661,0.7737280836242264,0.8212987733871016,0.16601829310844865,233861.60925
+Prevalence baseline,constant fitted prior,No covariates,2017-02,2017-03 to 2017-04,0.0,0.6701879394653315,0.38895682438152573,0.5,0.2385581238192369,0.0
